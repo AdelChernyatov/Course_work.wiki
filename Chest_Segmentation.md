@@ -14,5 +14,6 @@
 * Изучена Unet-архитектура и составлено ревью [U-Net Review](https://www.evernote.com/shard/s715/sh/31ccaa16-d91d-b4dd-b286-6626f692ef60/tzKwGOFtDsXpcTj-apfBpqO2Qzf2KR9qwYB_fnuQsc8aDnslHXKudbb_rg)
 * Протестировал Pytorch Lightning [Repo](https://github.com/AdelChernyatov/Course_work/blob/homework/Pytorch_ligthing.ipynb)
 * [Обзор литературы](https://www.evernote.com/shard/s715/sh/38b945ad-c5bb-3cab-2ebf-2e1872afe228/vJhRAEH8ahZdebIipB2pF9l8ctgd64fASMRRH1wJBOA6jdwgvhEzJK-PSA)
+
 Вопросы для обсуждения:
 
