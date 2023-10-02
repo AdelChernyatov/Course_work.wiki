@@ -6,12 +6,13 @@
 Запланировано:
 * Найти набор данных с размеченной грудной клеткой
 * Изучить U-net и сделать ревью
-* Изучить Pytorch.Lightning - потестить модель(MNIST)
+* Изучить Pytorch Lightning - потестить модель(MNIST)
 * Обзор литературы по методам сегментации
 
 Удалось реализовать:
 * Найден набор данных [Dataset](https://www.evernote.com/shard/s715/sh/05847b1a-10bf-fbca-7712-c542e2f100e9/kTFh6g6MxyifS87Cd2bOKtgHfzGwYjtKJMyB1asJ0FXjFsiI_LolP_h77Q)
 * Изучена Unet-архитектура и составлено ревью [U-Net Review](https://www.evernote.com/shard/s715/sh/31ccaa16-d91d-b4dd-b286-6626f692ef60/tzKwGOFtDsXpcTj-apfBpqO2Qzf2KR9qwYB_fnuQsc8aDnslHXKudbb_rg)
-
+* Протестировал Pytorch Lightning [Repo](https://github.com/AdelChernyatov/Course_work/blob/homework/Pytorch_ligthing.ipynb)
+* 
 Вопросы для обсуждения:
 
