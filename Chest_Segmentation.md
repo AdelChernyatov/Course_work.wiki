@@ -15,5 +15,10 @@
 * Протестировал Pytorch Lightning [Repo](https://github.com/AdelChernyatov/Course_work/blob/homework/Pytorch_ligthing.ipynb)
 * [Обзор литературы](https://www.evernote.com/shard/s715/sh/38b945ad-c5bb-3cab-2ebf-2e1872afe228/vJhRAEH8ahZdebIipB2pF9l8ctgd64fASMRRH1wJBOA6jdwgvhEzJK-PSA)
 
-Вопросы для обсуждения:
+## 04.10 - 25.10
 
+Запланировано:
+* Реализовать архитектуру U-net
+* Обучить U-Net сегментировать легкие
+* Вывести propability map на границе легких
+* Визуализировать результаты
