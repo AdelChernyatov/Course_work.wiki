@@ -30,6 +30,8 @@
 * Реализация построение масок по аннотациям( json файл )
 * Реализация UnetDataModule
 
+[commit](https://github.com/AdelChernyatov/Course_work/blob/homework/Data_processing.ipynb)
+
 ## 25.10 - 09.11
 
 Запланировано:
