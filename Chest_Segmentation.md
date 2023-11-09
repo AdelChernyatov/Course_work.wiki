@@ -41,4 +41,5 @@
 Реализовано:
 * Построение архитектуры U-Net
 * Тренировка модели(не до конца)
+
 [commit](https://github.com/AdelChernyatov/Course_work/blob/homework/U-Net.ipynb)
