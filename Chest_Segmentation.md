@@ -54,6 +54,6 @@
 * Тренировка модели
 * Тестирование модели
 
-[commit](https://github.com/AdelChernyatov/Course_work/blob/homework/U-Net.ipynb)
+[commit](https://github.com/AdelChernyatov/Course_work/commit/c46cc2ac50d03d21a070a6725142f03d1edf1a3e)
 
-# [Полный Отчет](https://github.com/AdelChernyatov/Course_work/blob/homework/U-Net.ipynb)
+# [Полный Отчет](https://www.evernote.com/shard/s715/sh/05847b1a-10bf-fbca-7712-c542e2f100e9/kTFh6g6MxyifS87Cd2bOKtgHfzGwYjtKJMyB1asJ0FXjFsiI_LolP_h77Q)
