@@ -43,3 +43,15 @@
 * Тренировка модели(не до конца)
 
 [commit](https://github.com/AdelChernyatov/Course_work/blob/homework/U-Net.ipynb)
+
+## 09.11 - 14.11
+
+Запланировано:
+* Тренировка модели
+* Тестирование модели
+
+Реализовано:
+* Тренировка модели
+* Тестирование модели
+
+[commit](https://github.com/AdelChernyatov/Course_work/blob/homework/U-Net.ipynb)
