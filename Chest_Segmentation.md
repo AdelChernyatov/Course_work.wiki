@@ -55,3 +55,5 @@
 * Тестирование модели
 
 [commit](https://github.com/AdelChernyatov/Course_work/blob/homework/U-Net.ipynb)
+
+# [Полный Отчет] (https://github.com/AdelChernyatov/Course_work/blob/homework/U-Net.ipynb)
