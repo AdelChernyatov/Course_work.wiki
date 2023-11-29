@@ -56,4 +56,19 @@
 
 [commit](https://github.com/AdelChernyatov/Course_work/commit/c46cc2ac50d03d21a070a6725142f03d1edf1a3e)
 
+
+## 14.11 - 29.11
+
+Запланировано:
+* Вычислить коэф. Дайса.
+* Визуализировать плохо предсказанные маски с наложением ground truth контуров
+* Предсказывать 2 сегментационные маски (изображение с двумя каналами): (1) маска (как сейчас) и (2) контур маски
+
+Реализовано:
+* Вычислить коэф. Дайса.
+* Визуализировать плохо предсказанные маски с наложением ground truth контуров
+* Обработка контуров, создание нового датафрейма с контурами, изменение UnetDataModule, создание UnetDataModule 
+
+commit(https://github.com/AdelChernyatov/Course_work/commit/85f2fb48ba55aedb536a58db520e26fe6796db94)
+
 # [Полный Отчет](https://www.evernote.com/shard/s715/sh/05847b1a-10bf-fbca-7712-c542e2f100e9/kTFh6g6MxyifS87Cd2bOKtgHfzGwYjtKJMyB1asJ0FXjFsiI_LolP_h77Q)
