@@ -84,6 +84,7 @@
 * Подстроил процесс обучения под 2 сегментационные маски
 * CLearML внедрить
 * Обучить модель
+
 [commit](https://github.com/AdelChernyatov/Course_work/commit/a02e6e40b15bf6524b799c224a02ba3ef8a03619)
 
 
